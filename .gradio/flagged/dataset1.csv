@@ -1,0 +1,3 @@
+Platform,Genre,Publisher,NA_Sales,EU_Sales,JP_Sales,Other_Sales,Year,Predicted Global Sales (millions),timestamp
+NES,Racing,Microsoft,19,69,65,12,2020,165.01,2026-01-21 18:47:14.520339
+NES,Racing,Microsoft,19,69,65,12,2020,165.01,2026-01-21 18:47:24.402637
